@@ -1,0 +1,15 @@
+
+> boutique-demo@1.0.0 test
+> node --test --test-reporter=spec
+
+✔ 100 $ avec 10 % de remise = 90 $ (1.013896ms)
+✔ 200 $ avec 10 % de remise = 180 $ (0.196485ms)
+✔ 50 $ sans remise = 50 $ (0.101238ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.269666
